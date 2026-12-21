@@ -1,0 +1,85 @@
+:root {
+  --hh-bg: #f7f5f2;
+  --hh-text: #1a1a1a;
+  --hh-accent: #d93025;
+  --hh-accent-light: #fce8e6;
+  --hh-border: #e5e2de;
+  --hh-radius: 8px;
+}
+
+body {
+  background-color: var(--hh-bg);
+  color: var(--hh-text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+}
+
+.app-nav {
+  margin-bottom: 20px;
+}
+
+.query-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.query-title {
+  min-width: 200px;
+  font-weight: 500;
+}
+
+.query-label {
+  color: #6b6b6b;
+  font-size: 13px;
+}
+
+.query-input {
+  width: 180px;
+}
+
+.table-responsive {
+  max-height: 460px;
+  overflow: auto;
+  border: 1px solid var(--hh-border);
+  border-radius: var(--hh-radius);
+}
+
+.table {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+.sql-text {
+  background: #f1efec;
+  border: 1px solid var(--hh-border);
+  border-radius: var(--hh-radius);
+  padding: 10px 12px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+pre.plan {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: var(--hh-radius);
+  padding: 14px 16px;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 14px;
+}

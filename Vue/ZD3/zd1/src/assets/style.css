@@ -1,0 +1,130 @@
+:root {
+  --hh-bg: #f7f5f2;
+  --hh-card-bg: #ffffff;
+  --hh-text: #1a1a1a;
+  --hh-text-muted: #6b6b6b;
+  --hh-accent: #d93025;
+  --hh-accent-light: #fce8e6;
+  --hh-border: #e5e2de;
+  --hh-radius: 8px;
+  --hh-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  background-color: var(--hh-bg);
+  color: var(--hh-text);
+  font-family: 'hh sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.app-nav {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.page-title:hover{
+    color:white;
+}
+
+.convert-page {
+  max-width: 480px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid var(--hh-border);
+  border-radius: var(--hh-radius);
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--hh-accent);
+  box-shadow: 0 0 0 2px var(--hh-accent-light);
+}
+
+.result-box {
+  background-color: var(--hh-card-bg);
+  border: 1px solid var(--hh-border);
+  border-radius: var(--hh-radius);
+  padding: 16px;
+  font-size: 15px;
+  box-shadow: var(--hh-shadow);
+}
+
+.result-value {
+  font-weight: 600;
+  color: var(--hh-accent);
+}
+
+.resume-card {
+  background-color: var(--hh-card-bg);
+  border: 1px solid var(--hh-border);
+  border-radius: var(--hh-radius);
+  padding: 24px;
+  box-shadow: var(--hh-shadow);
+}
+
+.resume-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.resume-photo {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: var(--hh-radius);
+  background-color: var(--hh-bg);
+}
+
+.resume-header-text {
+  flex: 1;
+}
+
+.resume-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.resume-job {
+  font-size: 14px;
+  color: var(--hh-text-muted);
+  margin: 0 0 2px;
+}
+
+.resume-city {
+  font-size: 14px;
+  color: var(--hh-text-muted);
+  margin: 0;
+}
+
+.resume-divider {
+  height: 1px;
+  background-color: var(--hh-border);
+  margin: 20px 0;
+}
+
+.resume-section p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+.resume-label {
+  color: var(--hh-text-muted);
+  font-weight: 400;
+}
